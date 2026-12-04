@@ -1,7 +1,7 @@
 locals {
   bucket_name             = "origin-s3-bucket-test"
   destination_bucket_name = "replica-s3-bucket-test"
-  origin_region           = "eu-west-1"
+  origin_region           = "ca-central-1"
   replica_region          = "eu-central-1"
   source_root_user_arn    = "arn:aws:iam::${data.aws_caller_identity.current.account_id}:root"
 }
